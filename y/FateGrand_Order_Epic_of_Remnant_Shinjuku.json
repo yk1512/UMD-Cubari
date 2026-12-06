@@ -1,14 +1,16 @@
 {
   "title": "Fate/Grand Order -Epic of Remnant- Shinjuku",
-  "description": "",
+  "description": "Shinjuku, 1999. A new Singularity appears before Fujimaru Ritsuka and the rest of Chaldea, who have already restored the Human Order. Rayshifting once more to purge the distortion in history, Fujimaru finds a metropolis turned into an aberrant realm of perpetual night. Together with a mysterious Servant who calls himself the Archer of Shinjuku, he races through the skyscrapers of a dying century, where a plot for the perfect crime is already in motion.",
   "artist": "Sasaki Shounen",
   "author": "Type-Moon",
   "cover": "https://i.imgur.com/DYk0Zp2.jpg",
   "chapters": {
     "005.5": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485296",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/ljyqo9n3d42"
+      }
     },
     "006": {
       "title": "",
@@ -26,8 +28,10 @@
     },
     "008": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485309",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/6eyrogpwxyp"
+      }
     },
     "009": {
       "title": "",
@@ -38,8 +42,10 @@
     },
     "010": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485341",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/ej7momgq94d"
+      }
     },
     "011": {
       "title": "",
@@ -50,18 +56,24 @@
     },
     "012": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485321",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/pg73v9zxgyr"
+      }
     },
     "013": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485344",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/bp459xabn75"
+      }
     },
     "014": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485391",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/9249qzobbyn"
+      }
     },
     "015": {
       "title": "",
@@ -86,23 +98,31 @@
     },
     "018.1": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485344",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/md7oog6r27p"
+      }
     },
     "018.2": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485358",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/lqyeb39bmyd"
+      }
     },
     "018.3": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485372",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/qe4gbdobq7j"
+      }
     },
     "019": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485423",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/xny8jxbj27b"
+      }
     },
     "020.1": {
       "title": "",
@@ -113,13 +133,17 @@
     },
     "020.2": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485424",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/a8462av2zyx"
+      }
     },
     "021": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485413",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/md7oog6o27p"
+      }
     },
     "022.1": {
       "title": "",
@@ -137,8 +161,10 @@
     },
     "022.3": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485404",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/vj4jbdra378"
+      }
     },
     "022.4": {
       "title": "",
@@ -163,33 +189,45 @@
     },
     "023.3": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485422",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/ljyqo9nlx42"
+      }
     },
     "023.4": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485435",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/6eyrogpjlyp"
+      }
     },
     "024.1": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485443",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/xny8jxbdw7b"
+      }
     },
     "024.2": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485442",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/qb4zo9azl7j"
+      }
     },
     "024.3": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485437",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/qe4gbdogk7j"
+      }
     },
     "024.4": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485463",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/dl7pojx3j4o"
+      }
     },
     "025.1": {
       "title": "",
@@ -207,13 +245,17 @@
     },
     "026.1": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485455",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/9249qzor8yn"
+      }
     },
     "026.2": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485456",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/ne7bbw8ag75"
+      }
     },
     "027.1": {
       "title": "",
@@ -231,13 +273,17 @@
     },
     "027.3": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485467",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/na7kbz3jw78"
+      }
     },
     "028.1": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485469",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/ljyqo9nwx42"
+      }
     },
     "028.2": {
       "title": "",
@@ -248,28 +294,52 @@
     },
     "028.3": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485468",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/vj4jbdrl978"
+      }
     },
     "029.1": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485483",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/6eyrogpelyp"
+      }
     },
     "029.2": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485479",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/pg73v9zeoyr"
+      }
     },
     "029.3": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485486",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/lqyeb39xzyd"
+      }
     },
     "029.4": {
       "title": "",
-      "last_updated": "1787481803",
-      "groups": {}
+      "last_updated": "1787485485",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/qb4zo9axl7j"
+      }
+    },
+    "029.5": {
+      "title": "",
+      "last_updated": "1789864810",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/n87w32zrgyx"
+      }
+    },
+    "030.1": {
+      "title": "",
+      "last_updated": "1796555552",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/6eyrp3gzl4p"
+      }
     }
   }
 }
