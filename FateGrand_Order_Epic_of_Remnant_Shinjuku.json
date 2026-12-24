@@ -336,9 +336,16 @@
     },
     "030.1": {
       "title": "",
-      "last_updated": "1796555573",
+      "last_updated": "1796384691",
       "groups": {
         "UMD": "/proxy/api/imgchest/chapter/6eyrp3gzl4p"
+      }
+    },
+    "030.2": {
+      "title": "",
+      "last_updated": "1798083180",
+      "groups": {
+        "UMD": "/proxy/api/imgchest/chapter/gyvdz6r8zy8"
       }
     }
   }
